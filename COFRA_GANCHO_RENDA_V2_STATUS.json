@@ -1,0 +1,75 @@
+{
+  "created_at": "2026-11-29T14:04:25-03:00",
+  "status": "draft_awaiting_user_music",
+  "requested_track": "Happy Nation",
+  "music_file_received": false,
+  "music_included": false,
+  "duration_seconds": 33.3,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "narrator": {
+    "engine": "Edge TTS",
+    "voice": "pt-BR-AntonioNeural",
+    "reference_voice_cloned": false,
+    "exact_reference_voice_match_confirmed": false
+  },
+  "snake": {
+    "engine": "Piper pt_BR-faber-medium",
+    "new_original_game_speech_started_and_finished": true,
+    "synthetic_gift_event_created": false,
+    "scripted_humor_labeled": true
+  },
+  "checks": {
+    "lint": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "runtime": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "layout": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "contrast": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "craft": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "audio": {
+      "errors": 0,
+      "warnings": 0
+    }
+  },
+  "full_decode_errors": 0,
+  "audio_lufs": -16.0,
+  "audio_true_peak_dbfs": -3.8,
+  "audio_validation": "ASR and measurements, not directly heard",
+  "no_guaranteed_income_claim": true,
+  "live_or_rtmp_started": false,
+  "posted_to_tiktok": false,
+  "pending": [
+    "User must attach their Happy Nation file to complete the requested soundtrack."
+  ],
+  "artifacts": {
+    "COFRA_GANCHO_RENDA_V2_BASE_SEM_TRILHA.mp4": {
+      "bytes": 14838992,
+      "sha256": "5148700faec62cbfd070d13ef1921d215beab2758d85596572f8385b8f51c8cc"
+    },
+    "COFRA_GANCHO_RENDA_V2_CAPA.jpg": {
+      "bytes": 46898,
+      "sha256": "96204c60a054d0238883e3a52f4802acbdcaba4dc967bc32252763d3268436d9"
+    },
+    "COFRA_GANCHO_RENDA_V2_ROTEIRO.md": {
+      "bytes": 998,
+      "sha256": "76692c745405e5fcbc59a2e34cca02f7722412b5f34720bc463408ea59e38ee8"
+    }
+  }
+}
