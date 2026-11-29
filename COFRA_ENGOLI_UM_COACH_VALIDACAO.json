@@ -1,0 +1,21 @@
+{
+  "title": "Eu engoli um coach",
+  "created_at": "2026-11-29T12:18:53-03:00",
+  "duration_seconds": 12.2,
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC stereo",
+  "speech": "Piper pt_BR-faber-medium, synthetic voice, fictional humor script",
+  "scene": "Original Snake Reyers 0.1.9, Godot 4.7 MovieMaker offline",
+  "source_resolution": "540x960, enlarged during editing",
+  "soundtrack": "Neon Garden, original CC0 instrumental; original procedural sound effects",
+  "game_speech_started_and_finished": true,
+  "full_decode_errors": 0,
+  "asr_checked": true,
+  "asr_note": "Local Whisper base recognized hook, invitation and punchline; transcribed engoli as engolhei.",
+  "no_live_or_broadcast_started": true,
+  "no_gt3_fps_claim": true,
+  "sha256": "153a3b5cec31befe3352933efc42342549cb8d99ac65b2f5088192a3891430b4"
+}

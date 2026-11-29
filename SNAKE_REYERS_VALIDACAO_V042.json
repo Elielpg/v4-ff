@@ -1,0 +1,112 @@
+{
+  "version": "0.4.2",
+  "validated_at": "2026-11-29T12:18:53-03:00",
+  "tests": {
+    "adapter_python": 344,
+    "original_python": 67,
+    "node": 3,
+    "browser_checks": 5,
+    "real_local_model_dialogue_prompts": 8,
+    "knowledge_tests": 27,
+    "complete_helper_migration_and_rollback": true,
+    "original_received_files_unchanged": 127
+  },
+  "model": "Existing Qwen3-4B-Instruct-2507 Q4_K_M, no weights downloaded or replaced",
+  "conversation": {
+    "generated_greetings": true,
+    "original_identity_and_content_guards": true,
+    "sarcasm": "Prompt-guided, not guaranteed",
+    "memory_turns_per_viewer": 2,
+    "memory_ttl_seconds": 3600,
+    "memory_max_viewers": 128,
+    "response_characters": [
+      150,
+      220,
+      320
+    ]
+  },
+  "retrieval": {
+    "optional": true,
+    "requires_internet": true,
+    "requires_paid_api_key": false,
+    "fixed_https_sources": [
+      "Wikipedia",
+      "Google News RSS",
+      "Frankfurter",
+      "wttr.in"
+    ],
+    "arbitrary_url_fetching": false,
+    "redirects_followed": false,
+    "model_os_command_execution": false,
+    "viewer_name_history_keys_sent_to_source": false,
+    "public_question_topic_sent_to_source": true,
+    "simultaneous_lookups": 1,
+    "requests_per_minute": 12,
+    "response_bytes_limit": 200000,
+    "cache_entries": 48,
+    "target_transport_deadline_seconds": 2.8,
+    "dns_absolute_deadline_guaranteed": false,
+    "currency_and_weather_numbers_formatted_from_source": true,
+    "public_probe_statuses": {
+      "encyclopedia": "found",
+      "currency": "found",
+      "news": "found",
+      "weather": "not_found"
+    }
+  },
+  "real_model_scope": "Real Qwen 4B local, public APIs, synthetic operator prompts, Linux CPU. No real LIVE or GT3.",
+  "real_model_seconds": [
+    7.266,
+    5.777,
+    11.5,
+    19.419,
+    0.009,
+    11.999
+  ],
+  "voice_models_keys_providers_music_progress_graphics_preserved": true,
+  "gift_receipts_fifo_preserved": true,
+  "comment_waiting_limit": 3,
+  "backup_and_restore": true,
+  "credentials_or_weights_or_original_pack_included": false,
+  "android_gt3_physical_validation": false,
+  "real_live_tested": false,
+  "broadcast_started": false,
+  "freeze_declared_fixed": false,
+  "limitations": [
+    "Small local model can still hallucinate or miss personality instructions.",
+    "Sources are fixed and bounded, not unrestricted browsing. RSS provides headlines only.",
+    "Recife public weather probe was rejected because the provider only resolved a neighborhood.",
+    "No physical GT3, capture, extended LIVE, latency-to-speaker or performance improvement benchmark.",
+    "The video is an offline export, not evidence of real-time 30 FPS on the phone."
+  ],
+  "artifacts": {
+    "SNAKE_REYERS_TERMUX_0_4_2.zip": {
+      "bytes": 29419943,
+      "sha256": "34cce81e9894d523731824dc67bb72e174ddf9abc6808fb52d7cf85baf4b4857"
+    },
+    "SNAKE_REYERS_CONVERSA_FONTES_V042.sh": {
+      "bytes": 1302583,
+      "sha256": "f993308ee4d3104d98bcab6893d9fefa67c81af8e9e6b8ff59868b21a1d0e2d7"
+    },
+    "COFRA_ENGOLI_UM_COACH_V1.mp4": {
+      "bytes": 25353268,
+      "sha256": "153a3b5cec31befe3352933efc42342549cb8d99ac65b2f5088192a3891430b4"
+    },
+    "COFRA_ENGOLI_UM_COACH_CAPA.jpg": {
+      "bytes": 76246,
+      "sha256": "a5c055ae18148568366beebfa25885bdc5d5e33e13e335facc05fb13fa79e2d1"
+    },
+    "COFRA_ENGOLI_UM_COACH_LEGENDA.txt": {
+      "bytes": 310,
+      "sha256": "d3944729e7d7895069a5d2abbda73d82d18cdeb2ea868d8e7b49d52d99629530"
+    },
+    "COFRA_ENGOLI_UM_COACH_VALIDACAO.json": {
+      "bytes": 859,
+      "sha256": "182a6991a1f873347acabb0201bbbc3dd5e2500225bfc6d53d939065c2866aac"
+    },
+    "SNAKE_REYERS_CONVERSA_FONTES_V042.md": {
+      "bytes": 10385,
+      "sha256": "4620e5a242107e8e476f0bdaa746e177b6dd639ea1aefaa48800014b10139d0f"
+    }
+  }
+}
