@@ -1,0 +1,85 @@
+{
+  "created_at": "2026-11-29T13:36:41-03:00",
+  "tool": "HyperFrames 0.9.106, local CLI, screenshot capture and software browser GPU",
+  "duration_seconds": 21.266667,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 638,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "scenes": 5,
+  "check": {
+    "lint": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "runtime": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "layout": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "contrast": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "craft": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "audio": {
+      "errors": 0,
+      "warnings": 0
+    }
+  },
+  "hyperframes_preview_opened": true,
+  "preview_javascript_errors": 0,
+  "complete_file_decode_errors": 0,
+  "audio": {
+    "integrated_lufs": -16.7,
+    "true_peak_dbfs": -3.5,
+    "clipping_detected": false,
+    "asr_key_phrases_present": true,
+    "validation": "Measured and transcribed with local Whisper; not directly heard."
+  },
+  "source_game_footage_resolution": "540x960, cropped and enlarged inside the native 1080x1920 graphics composition",
+  "reference": "User-provided 35.5 s square video; visual language and hook structure adapted, no source footage/audio or profile counters redistributed",
+  "scripted_demonstration_labeled_on_screen": true,
+  "actual_viewer_or_gift_events_fabricated": false,
+  "original_game_source_modified": false,
+  "live_or_rtmp_started": false,
+  "tiktok_posted": false,
+  "video_sha256": "c976bd2a9edc0a4b78a210cbd6a45ddbc657045caa2467aadba376a85e678c07",
+  "limitations": [
+    "No direct listening or human audio audition.",
+    "Whisper transcription can miss words, including engoli/dúvidando; ASR is not a perfect pronunciation score.",
+    "No audience retention, virality or LIVE-conversion results are available.",
+    "Game footage is enlarged; 1080p output does not create extra source detail."
+  ],
+  "editable_project_files": 58,
+  "artifacts": {
+    "COFRA_VOCE_SABE_COMO_HYPERFRAMES_V1.mp4": {
+      "bytes": 6923805,
+      "sha256": "c976bd2a9edc0a4b78a210cbd6a45ddbc657045caa2467aadba376a85e678c07"
+    },
+    "COFRA_VOCE_SABE_COMO_HYPERFRAMES_CAPA.jpg": {
+      "bytes": 50994,
+      "sha256": "bde3612ff89b25930d0197ac444b3050ecffd4a2f290989859c5dcf374348693"
+    },
+    "COFRA_VOCE_SABE_COMO_HYPERFRAMES_LEGENDA.txt": {
+      "bytes": 266,
+      "sha256": "beae35efb19d70bab259d7a5c883c538ad5c2550eac8faaadfa5227f93bf0caa"
+    },
+    "COFRA_GUIA_DO_CANAL_HYPERFRAMES_V1.md": {
+      "bytes": 4907,
+      "sha256": "785ffd0bfb3ff95a11b1c12c8fde3c07d7755b03aa0d207c112d06cc0d4e1cd7"
+    },
+    "COFRA_HYPERFRAMES_CANAL_V1.zip": {
+      "bytes": 7688572,
+      "sha256": "aeb6ea6f3f79364fc7a4c846a1872f0f129ff11f28d8715be38ec0a65fc75758"
+    }
+  }
+}
